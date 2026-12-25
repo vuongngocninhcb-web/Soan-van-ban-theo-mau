@@ -1,0 +1,11 @@
+const D=require('docx'), fs=require('fs'), SVB=require('../src/core.js');
+const cfg=JSON.parse(JSON.stringify(SVB.CAU_HINH_MAC_DINH));
+const out=process.argv[2];
+(async()=>{ let i=0;
+for (const m of SVB.MAU){ i++;
+  const doc=JSON.parse(JSON.stringify(m)); doc.so=''; doc.ngay='';
+  doc.nguoiKy=cfg.nguoiKy.find(x=>x.id===m.nguoiKy)||cfg.nguoiKy[0]; doc.dongLuu=m.dongLuu||cfg.dongLuu;
+  const ten=String(i).padStart(2,'0')+' '+m.ten.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').replace(/,/g,'')+'.docx';
+  fs.writeFileSync(out+'/'+ten, await D.Packer.toBuffer(SVB.dungVanBan(doc,cfg,D)));
+  console.log(ten);
+}})();

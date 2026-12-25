@@ -1,0 +1,10 @@
+const fs=require('fs');
+let h=fs.readFileSync('src/app.html','utf8');
+const rep=(k,f)=>{const c=fs.readFileSync(f,'utf8'); if(c.includes('</script')) throw k; h=h.replace('/*@@'+k+'@@*/',()=>c);};
+rep('DOCX','node_modules/docx/build/index.umd.js');
+rep('JSZIP','node_modules/jszip/dist/jszip.min.js');
+rep('XLSX','node_modules/xlsx/dist/xlsx.full.min.js');
+rep('CORE','src/core.js'); rep('UI','src/ui.js');
+fs.mkdirSync('dist',{recursive:true});
+fs.writeFileSync('dist/Soan-van-ban-theo-mau.html',h);
+console.log('ok',h.length);

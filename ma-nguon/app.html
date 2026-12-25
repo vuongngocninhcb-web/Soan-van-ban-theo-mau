@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soạn văn bản theo mẫu - Ban Tuyên giáo Tỉnh uỷ Cao Bằng</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="android-chrome-192x192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--do:#b71c1c;--do2:#8e1515;--vang:#fff8e1;--xam:#f4f4f6;--vien:#d9d9de;--chu:#222;--nhat:#666;--xanh:#1565c0;--canh:#e65100}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:14px;color:var(--chu);background:var(--xam)}
+header{background:var(--do);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:20}
+header h1{font-size:17px;margin:0;font-weight:600;flex:1;min-width:220px}
+header .phu{font-size:12px;opacity:.85;display:block;font-weight:400}
+button{font:inherit;cursor:pointer;border:1px solid var(--vien);background:#fff;border-radius:6px;padding:6px 11px;color:var(--chu)}
+button:hover{background:#f0f0f3}
+button.chinh{background:var(--do);border-color:var(--do);color:#fff}
+button.chinh:hover{background:var(--do2)}
+button.nho{padding:3px 8px;font-size:12px}
+header button{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+header button:hover{background:rgba(255,255,255,.25)}
+main{display:grid;grid-template-columns:230px minmax(0,1fr) 420px;gap:12px;padding:12px;align-items:start}
+@media(max-width:1250px){main{grid-template-columns:200px minmax(0,1fr)}#cotPhai{grid-column:1/-1}}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+.khung{background:#fff;border:1px solid var(--vien);border-radius:8px;padding:12px}
+.khung h2{font-size:14px;margin:0 0 10px;color:var(--do2);text-transform:uppercase;letter-spacing:.3px}
+.mau{display:block;width:100%;text-align:left;margin-bottom:6px;padding:8px 10px;border-radius:6px}
+.mau.chon{background:#fdecea;border-color:var(--do);font-weight:600}
+.mau small{display:block;color:var(--nhat);font-weight:400}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 12px}
+label{display:block;font-size:12px;color:var(--nhat);margin-bottom:3px}
+input[type=text],input[type=number],input[type=date],select,textarea{width:100%;font:inherit;padding:6px 8px;border:1px solid var(--vien);border-radius:6px;background:#fff}
+textarea{resize:vertical;line-height:1.45}
+textarea.noiDung{min-height:340px;font-family:"Times New Roman",serif;font-size:16px}
+.rong2{grid-column:span 2}
+.full{grid-column:1/-1}
+.thanhCongCu{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.goiY{font-size:12px;color:var(--nhat);margin:4px 0 0}
+.goiY code{background:var(--xam);padding:0 4px;border-radius:3px}
+.nhom{border-top:1px dashed var(--vien);margin-top:12px;padding-top:12px}
+.kemTheo{border:1px solid var(--vien);border-radius:6px;padding:10px;margin:8px 0;background:#fcfcfd}
+.dongChon{display:flex;flex-wrap:wrap;gap:4px 10px;margin:6px 0}
+.dongChon label{display:flex;gap:5px;align-items:center;color:var(--chu);font-size:13px;margin:0}
+.loi{padding:6px 8px;border-radius:6px;margin-bottom:6px;font-size:13px;background:#fff3e0;border-left:4px solid var(--canh)}
+.loi.nang{background:#ffebee;border-left-color:var(--do)}
+.loi b{display:block;font-size:12px}
+.ok{padding:8px;border-radius:6px;background:#e8f5e9;border-left:4px solid #2e7d32}
+.canhBaoMat{background:#ffebee;border:1px solid #ef9a9a;color:#b71c1c;padding:8px 12px;border-radius:6px;margin-bottom:10px;display:none}
+.xemTruoc{background:#e9e9ee;padding:10px;border-radius:6px;max-height:80vh;overflow:auto}
+.trang{background:#fff;width:794px;min-height:1123px;padding:76px 57px 76px 113px;margin:0 auto 12px;box-shadow:0 1px 4px rgba(0,0,0,.2);font-family:"Times New Roman",serif;font-size:18.7px;color:#000;transform-origin:top left}
+.trang .td{display:flex;gap:10px}
+.trang .td>div{text-align:center;line-height:1.25}
+.trang .p{text-align:justify;text-indent:38px;margin:0 0 8px;line-height:24px}
+.trang .g{text-align:center;text-indent:0;font-weight:bold}
+.trang table.bang{border-collapse:collapse;width:100%;font-size:17px;margin:4px 0 10px}
+.trang table.bang td{border:1px solid #000;padding:2px 5px;vertical-align:middle}
+.trang .ky{display:flex;margin-top:12px}
+.trang .nn{font-size:16px;line-height:1.3}
+.boc{transform:scale(.48);transform-origin:top left;width:794px}
+.bocNgoai{overflow:hidden}
+dialog{border:none;border-radius:10px;padding:0;max-width:960px;width:95vw;box-shadow:0 8px 40px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+.dlgDau{background:var(--do);color:#fff;padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.dlgDau h3{margin:0;font-size:15px}
+.dlgThan{padding:14px;max-height:72vh;overflow:auto}
+.dlgCuoi{padding:10px 14px;border-top:1px solid var(--vien);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+table.ds{width:100%;border-collapse:collapse;font-size:13px}
+table.ds th,table.ds td{border-bottom:1px solid var(--vien);padding:5px 6px;text-align:left;vertical-align:top}
+table.ds th{background:var(--xam);position:sticky;top:0}
+.trangThai{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:#323232;color:#fff;padding:8px 16px;border-radius:6px;display:none;z-index:99;font-size:13px}
+.an{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1>Soạn văn bản theo mẫu<span class="phu">Ban Tuyên giáo Tỉnh uỷ Cao Bằng · Thể thức theo Hướng dẫn số 05-HD/VPTW, ngày 27/5/2026 của Văn phòng Trung ương Đảng</span></h1>
+  <button id="btnNhap">Bản nháp</button>
+  <button id="btnLuu">Lưu nháp</button>
+  <button id="btnCauHinh">Cấu hình</button>
+  <button id="btnHuongDan">Hướng dẫn</button>
+</header>
+<main>
+  <section class="khung" id="cotTrai">
+    <h2>Thư viện mẫu</h2>
+    <div id="dsMau"></div>
+  </section>
+
+  <section class="khung" id="cotGiua">
+    <div class="canhBaoMat" id="canhBaoMat">Văn bản mật: ứng dụng không lưu nội dung trên trình duyệt (không lưu nháp, không tự lưu). Chỉ soạn trên máy tính đã bảo đảm an ninh, an toàn theo quy định về bảo vệ bí mật nhà nước. Ứng dụng chạy được khi không có mạng.</div>
+    <h2 id="tieuDeSoan">Soạn văn bản</h2>
+    <div class="luoi">
+      <div><label>Ký hiệu tên loại</label><input type="text" id="kyHieu"></div>
+      <div><label>Số (để trống chờ cấp số)</label><input type="text" id="so" inputmode="numeric"></div>
+      <div><label>Ngày ban hành (để trống nếu chưa có)</label><input type="date" id="ngay"></div>
+      <div id="oTenLoai"><label>Tên loại (in hoa)</label><input type="text" id="tenLoai"></div>
+      <div class="full"><label id="nhanTrichYeu">Trích yếu</label><input type="text" id="trichYeu"></div>
+      <div class="full" id="oDongPhu"><label>Dòng dưới trích yếu (nếu có, ví dụ thời gian tính số liệu)</label><input type="text" id="dongPhu"></div>
+      <div class="full" id="oKinhGui"><label><span id="nhanKinhGui">Kính gửi</span> (mỗi dòng một cơ quan)</label>
+        <textarea id="kinhGui" rows="2"></textarea>
+        <div class="dongChon" id="goiYKinhGui"></div>
+      </div>
+    </div>
+
+    <details class="nhom" id="nhomTuyChon">
+      <summary><b>Tuỳ chọn thể thức</b> (độ khẩn, độ mật, dự thảo, phạm vi lưu hành)</summary>
+      <div class="luoi" style="margin-top:8px">
+        <div><label>Dấu mức độ khẩn</label><select id="doKhan"><option value="">Không</option><option>KHẨN</option><option>THƯỢNG KHẨN</option><option>HOẢ TỐC</option></select></div>
+        <div><label>Dấu độ mật</label><select id="doMat"><option value="">Không</option><option>MẬT</option><option>TỐI MẬT</option><option>TUYỆT MẬT</option></select></div>
+        <div><label>Dự thảo lần</label><input type="number" id="duThao" min="1" placeholder="để trống nếu ban hành"></div>
+        <div><label>Chỉ dẫn phạm vi lưu hành</label><input type="text" id="phamVi" placeholder="ví dụ: TÀI LIỆU THU HỒI"></div>
+        <div class="rong2"><label>Ký hiệu người soạn thảo, số bản (cuối nơi nhận)</label><input type="text" id="kyHieuSoan" list="dlNguoiSoan" placeholder="ví dụ: VNN-05b"></div>
+      </div>
+    </details>
+
+    <div class="nhom">
+      <h2>Nội dung</h2>
+      <div class="thanhCongCu">
+        <button class="nho" id="btnVienDan">Chèn viện dẫn căn cứ</button>
+        <button class="nho" data-chen="I- ">Đề mục I-</button>
+        <button class="nho" data-chen="1. ">Mục 1.</button>
+        <button class="nho" data-chen="a) ">Mục a)</button>
+        <button class="nho" data-chen="- ">Gạch đầu dòng</button>
+        <button class="nho" id="btnBang">Chèn bảng</button>
+        <button class="nho" data-chen="## ">Dòng giữa in đậm</button>
+      </div>
+      <textarea class="noiDung" id="noiDung" spellcheck="false"></textarea>
+      <p class="goiY">Mỗi dòng là một đoạn. Dòng bắt đầu <code>I-</code> in đậm; <code>1.</code> in đậm phần số (đến dấu hai chấm, hoặc cả dòng nếu là tiêu đề ngắn); <code>a)</code> in nghiêng tương tự; <code>Điều 1.</code> in đậm chữ "Điều 1."; <code>## </code> dòng giữa in đậm; <code>~ </code> đoạn thường không định dạng; dòng bắt đầu <code>|</code> là hàng của bảng (hàng đầu là tiêu đề). Dán bảng từ Word, Excel tự đổi thành dạng <code>|</code>.</p>
+    </div>
+
+    <div class="nhom">
+      <h2>Phụ lục, văn bản kèm theo</h2>
+      <div id="dsKemTheo"></div>
+      <button class="nho" id="btnThemKemTheo">Thêm phụ lục, văn bản kèm theo</button>
+    </div>
+
+    <div class="nhom" id="nhomKy">
+      <h2>Người ký</h2>
+      <div class="luoi">
+        <div class="rong2"><label>Chọn người ký</label><select id="chonNguoiKy"></select></div>
+        <div><label>Quyền hạn (K/T, T/M, T/L)</label><input type="text" id="kyQuyenHan"></div>
+        <div><label>Chức vụ</label><input type="text" id="kyChucVu"></div>
+        <div><label>Họ và tên</label><input type="text" id="kyHoTen"></div>
+      </div>
+    </div>
+    <div class="nhom an" id="nhomKyBienBan">
+      <h2>Ký biên bản</h2>
+      <div class="luoi">
+        <div><label>Bên trái: chức danh</label><input type="text" id="bbTraiCD"></div>
+        <div><label>Bên trái: họ và tên</label><input type="text" id="bbTraiHT"></div>
+        <div><label>Bên phải: chức danh</label><input type="text" id="bbPhaiCD"></div>
+        <div><label>Bên phải: họ và tên</label><input type="text" id="bbPhaiHT"></div>
+      </div>
+    </div>
+
+    <div class="nhom" id="nhomNoiNhan">
+      <h2>Nơi nhận</h2>
+      <div class="dongChon" id="goiYNoiNhan"></div>
+      <label>Danh sách nơi nhận (mỗi dòng một nơi; ứng dụng tự thêm dấu "-" và dấu ";")</label>
+      <textarea id="noiNhan" rows="5"></textarea>
+      <div class="luoi" style="margin-top:6px"><div class="rong2"><label>Dòng lưu (kết thúc bằng dấu chấm)</label><input type="text" id="dongLuu"></div></div>
+    </div>
+  </section>
+
+  <section id="cotPhai">
+    <div class="khung" style="margin-bottom:12px">
+      <h2>Kiểm tra và xuất</h2>
+      <div class="dongChon"><label><input type="checkbox" id="haiMat"> In hai mặt (lề mặt sau trái 15 mm, phải 30 mm)</label></div>
+      <div class="thanhCongCu">
+        <button id="btnKiemTra">Kiểm tra</button>
+        <button class="chinh" id="btnXuat">Xuất Word (.docx)</button>
+        <button id="btnLamMoi">Mẫu trống</button>
+      </div>
+      <div id="ketQuaKiemTra"></div>
+    </div>
+    <div class="khung">
+      <h2>Xem trước <small style="text-transform:none;color:#666;font-weight:400">(gần đúng; bản Word là chuẩn)</small></h2>
+      <div class="xemTruoc"><div class="bocNgoai" id="bocNgoai"><div class="boc" id="xemTruoc"></div></div></div>
+    </div>
+  </section>
+</main>
+
+<datalist id="dlNguoiSoan"></datalist>
+
+<dialog id="dlgVienDan">
+  <div class="dlgDau"><h3>Chèn viện dẫn căn cứ</h3><button class="nho" data-dong>Đóng</button></div>
+  <div class="dlgThan">
+    <p class="goiY" style="margin-top:0">Câu viện dẫn ghi đủ tên loại, số ký hiệu, ngày tháng năm, cơ quan ban hành, trích yếu. Anh đọc lại trước khi dùng: trích yếu lấy nguyên từ sổ văn bản.</p>
+    <div class="thanhCongCu">
+      <label class="nho" style="display:inline-block"><input type="file" id="tepSoDen" accept=".xlsx,.xls,.csv" style="display:none"><span class="nho" style="border:1px solid var(--vien);border-radius:6px;padding:4px 9px;cursor:pointer;background:#fff;color:#222">Nạp sổ văn bản đến (Excel)</span></label>
+      <span id="ttSoDen" class="goiY"></span>
+    </div>
+    <input type="text" id="timVB" placeholder="Tìm theo số ký hiệu, cơ quan, trích yếu">
+    <div style="max-height:300px;overflow:auto;margin-top:8px"><table class="ds" id="bangVB"></table></div>
+    <div class="nhom">
+      <b>Hoặc nhập tay</b>
+      <div class="luoi" style="margin-top:6px">
+        <div><label>Tên loại</label><input type="text" id="vdLoai" placeholder="Công văn"></div>
+        <div><label>Số ký hiệu</label><input type="text" id="vdSo" placeholder="1913-CV/VPTU"></div>
+        <div><label>Ngày</label><input type="date" id="vdNgay"></div>
+        <div><label>Cơ quan ban hành</label><input type="text" id="vdCQ" placeholder="Văn phòng Tỉnh uỷ"></div>
+        <div class="full"><label>Trích yếu</label><input type="text" id="vdTY"></div>
+      </div>
+      <div class="thanhCongCu"><button class="nho" id="btnTaoVD">Tạo câu viện dẫn</button></div>
+    </div>
+    <label>Câu viện dẫn (sửa được)</label>
+    <textarea id="cauVD" rows="3"></textarea>
+  </div>
+  <div class="dlgCuoi"><button data-dong>Huỷ</button><button class="chinh" id="btnChenVD">Chèn vào vị trí con trỏ</button></div>
+</dialog>
+
+<dialog id="dlgCauHinh">
+  <div class="dlgDau"><h3>Cấu hình dùng chung</h3><button class="nho" data-dong>Đóng</button></div>
+  <div class="dlgThan">
+    <div class="luoi">
+      <div><label>Cơ quan cấp trên</label><input type="text" id="chCapTren"></div>
+      <div><label>Cơ quan ban hành</label><input type="text" id="chBanHanh"></div>
+      <div><label>Ký hiệu cơ quan</label><input type="text" id="chKyHieu"></div>
+      <div><label>Tên cơ quan (in thường, dùng trong dòng kèm theo)</label><input type="text" id="chTen"></div>
+      <div><label>Địa danh</label><input type="text" id="chDiaDanh"></div>
+      <div><label>Cỡ chữ nội dung</label><select id="chCoChu"><option>14</option><option>15</option></select></div>
+      <div><label>Giãn dòng (pt, Exactly)</label><select id="chGianDong"><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option></select></div>
+      <div class="rong2"><label>&nbsp;</label><label style="display:flex;gap:6px;align-items:center;color:#222"><input type="checkbox" id="chDamChucVu"> In đậm chức vụ khi cấp trưởng ký trực tiếp</label></div>
+    </div>
+    <div class="nhom"><b>Người ký</b>
+      <table class="ds" id="bangNguoiKy" style="margin-top:6px"></table>
+      <button class="nho" id="btnThemNguoiKy" style="margin-top:6px">Thêm người ký</button>
+    </div>
+    <div class="nhom luoi">
+      <div class="rong2"><label>Nơi nhận thường dùng (mỗi dòng một nơi)</label><textarea id="chNoiNhan" rows="8"></textarea></div>
+      <div><label>Dòng lưu mặc định</label><input type="text" id="chDongLuu"></div>
+      <div class="rong2"><label>Gợi ý "Kính gửi" (mỗi dòng một cơ quan)</label><textarea id="chKinhGui" rows="4"></textarea></div>
+      <div><label>Ký hiệu người soạn thảo (mỗi dòng một ký hiệu)</label><textarea id="chNguoiSoan" rows="4"></textarea></div>
+    </div>
+  </div>
+  <div class="dlgCuoi">
+    <button id="btnXuatCH">Xuất tệp cấu hình</button>
+    <label style="margin:0"><input type="file" id="tepCH" accept=".json" style="display:none"><span style="display:inline-block;border:1px solid var(--vien);border-radius:6px;padding:6px 11px;cursor:pointer;background:#fff;color:#222">Nạp tệp cấu hình</span></label>
+    <button id="btnMacDinhCH">Khôi phục mặc định</button>
+    <button class="chinh" id="btnLuuCH">Lưu cấu hình</button>
+  </div>
+</dialog>
+
+<dialog id="dlgNhap">
+  <div class="dlgDau"><h3>Bản nháp đã lưu trên máy này</h3><button class="nho" data-dong>Đóng</button></div>
+  <div class="dlgThan">
+    <table class="ds" id="bangNhap"></table>
+    <p class="goiY">Bản nháp lưu trong trình duyệt của máy đang dùng. Muốn chuyển sang máy khác, dùng "Xuất tệp nháp" rồi "Nạp tệp nháp".</p>
+  </div>
+  <div class="dlgCuoi">
+    <button id="btnXuatNhap">Xuất tệp nháp (văn bản đang soạn)</button>
+    <label style="margin:0"><input type="file" id="tepNhap" accept=".json" style="display:none"><span style="display:inline-block;border:1px solid var(--vien);border-radius:6px;padding:6px 11px;cursor:pointer;background:#fff;color:#222">Nạp tệp nháp</span></label>
+  </div>
+</dialog>
+
+<dialog id="dlgHuongDan">
+  <div class="dlgDau"><h3>Hướng dẫn sử dụng</h3><button class="nho" data-dong>Đóng</button></div>
+  <div class="dlgThan" style="line-height:1.55">
+    <ol>
+      <li>Chọn mẫu ở cột trái. Mẫu có sẵn bố cục và các chỗ trống "..." cần điền.</li>
+      <li>Điền số (nếu đã cấp), ngày, trích yếu, kính gửi. Ký hiệu cơ quan, tên cơ quan lấy từ Cấu hình.</li>
+      <li>Soạn nội dung theo quy ước đề mục (ghi dưới ô nội dung). Bấm "Chèn viện dẫn căn cứ" để ghi đủ thành phần văn bản được viện dẫn lần đầu.</li>
+      <li>Thêm phụ lục, chương trình, đề cương kèm theo nếu có. Ứng dụng tự ghi dòng "(Kèm theo ...)" và đánh số trang riêng cho phần kèm theo.</li>
+      <li>Chọn người ký, nơi nhận. Dòng đầu nơi nhận của công văn là "Như trên".</li>
+      <li>Bấm "Kiểm tra" để xem các chỗ còn thiếu, rồi "Xuất Word (.docx)". Sau khi xuất, anh có thể mở bằng ứng dụng "Rà soát chính tả, điều chỉnh thể thức văn bản" để rà soát chính tả.</li>
+    </ol>
+    <p><b>Thể thức đã áp dụng:</b> khổ A4; lề trên 20 mm, dưới 20 mm, trái 30 mm, phải 15 mm; Times New Roman; tiêu đề "ĐẢNG CỘNG SẢN VIỆT NAM" in hoa cỡ 15 đậm có gạch dưới; tên cơ quan ban hành in hoa cỡ 14 đậm; tên loại in hoa cỡ 15 đậm; trích yếu cỡ 14 đậm, dưới có 05 dấu gạch nối; công văn có trích yếu cỡ 12 nghiêng dưới số ký hiệu; nội dung dàn đều hai lề, thụt đầu dòng 10 mm, cách đoạn 6 pt, giãn dòng theo Cấu hình; "Nơi nhận:" cỡ 14 gạch chân, danh sách cỡ 12; quyền hạn người ký in hoa cỡ 14 đậm, chức vụ in hoa cỡ 14 đứng, họ tên cỡ 14 đậm; số trang ở giữa phía trên, không hiện ở trang đầu.</p>
+    <p><b>Văn bản mật:</b> chọn dấu độ mật hoặc mẫu "Báo cáo mật". Ứng dụng in khung độ mật màu đỏ dưới số ký hiệu để định vị; bản giấy đóng dấu theo quy định. Khi soạn văn bản mật, ứng dụng không lưu nháp.</p>
+    <p><b>Dữ liệu:</b> mọi xử lý diễn ra trên máy; ứng dụng không gửi nội dung lên mạng.</p>
+  </div>
+</dialog>
+
+<div class="trangThai" id="trangThai"></div>
+
+<script>/*@@DOCX@@*/</script>
+<script>/*@@JSZIP@@*/</script>
+<script>/*@@XLSX@@*/</script>
+<script>/*@@CORE@@*/</script>
+<script>/*@@UI@@*/</script>
+</body>
+</html>
